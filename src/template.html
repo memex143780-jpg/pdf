@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>موسوعة الصحابة</title>
+<meta name="claude:search" content="موسوعة تفاعلية بالعربية عن الصحابة والصحابيات رضي الله عنهم: ثلاثون ترجمة موثقة بالجزء والصفحة، ومكتبة أحاديث مخرّجة من كتب السنة، وتصنيفات وبحث، ورحلة يومية فيها صحابي اليوم وقصته واختباره، مع نقاط وسلسلة أيام ولوحة إنجازات.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#0f3d2e; --deep2:#145a43; --on-deep:#f6efdc; --on-deep-soft:#c5d6c9; --gold-on-deep:#e5c26b;
+  --bg:#fbf6ea; --card:#fffdf7; --ink:#1d2a24; --soft:#5a655c; --gold:#8a610c; --gold-btn:#9a6f14; --on-gold:#fffaf0;
+  --line:#e3d3a5; --mint:#dcebe0; --badge:#f0dfb4; --badge-ink:#6b4a08; --ok:#cfe6d6; --ok-ink:#12513a; --bad:#f6d9d2; --bad-ink:#8c2a1a;
+  --feature:#f5ead2; --shadow:0 3px 10px rgba(70,50,10,.09);
+  --serif:"Amiri","Traditional Arabic","Times New Roman",serif; --sans:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){
+  --bg:#0d1914; --card:#15261f; --ink:#ece7d8; --soft:#a9b8ad; --gold:#dcb65a; --gold-btn:#d3a945; --on-gold:#231a04;
+  --line:#3c4d3c; --mint:#11231b; --badge:#3d3517; --badge-ink:#ecd08a; --ok:#1c4a37; --ok-ink:#bfe8cf; --bad:#55271f; --bad-ink:#ffcfc4;
+  --feature:#1c2f25; --shadow:none; color-scheme:dark}}
+:root[data-theme=dark]{
+  --bg:#0d1914; --card:#15261f; --ink:#ece7d8; --soft:#a9b8ad; --gold:#dcb65a; --gold-btn:#d3a945; --on-gold:#231a04;
+  --line:#3c4d3c; --mint:#11231b; --badge:#3d3517; --badge-ink:#ecd08a; --ok:#1c4a37; --ok-ink:#bfe8cf; --bad:#55271f; --bad-ink:#ffcfc4;
+  --feature:#1c2f25; --shadow:none; color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.8 var(--sans);overflow-wrap:break-word}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.45;margin:0;text-wrap:balance}
+p{margin:0} a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold-on-deep);outline-offset:2px;box-shadow:0 0 0 2px var(--deep)}
+main:focus{outline:none}
+.wrap{max-width:1080px;margin:auto;padding-inline:16px}
+.pattern{--pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' fill='none' stroke='%23e5c26b' stroke-opacity='.17'%3E%3Cpath d='M28 28h40v40H28z'/%3E%3Cpath d='M48 20l28 28-28 28-28-28z'/%3E%3Ccircle cx='48' cy='48' r='13'/%3E%3Cpath d='M0 20L20 0M76 0l20 20M96 76L76 96M20 96L0 76M48 0v20M48 76v20M0 48h20M76 48h20'/%3E%3C/svg%3E");background-color:var(--deep);background-image:var(--pat);color:var(--on-deep)}
+/* header */
+.top{position:sticky;top:0;z-index:20;background:var(--deep);color:var(--on-deep);border-bottom:1px solid #a8863a}
+.top .wrap{display:flex;align-items:center;gap:12px;min-height:60px}
+.brand{font:700 1.35rem/1.3 var(--serif);text-decoration:none;display:flex;align-items:center;min-height:44px;margin-inline-end:auto}
+.top nav{display:flex;gap:2px}
+.top nav a{text-decoration:none;padding:0 11px;min-height:44px;display:flex;align-items:center;border-radius:8px;color:var(--on-deep-soft)}
+.top nav a:hover{background:var(--deep2);color:var(--on-deep)}
+.top nav a[aria-current]{color:var(--gold-on-deep);font-weight:700}
+#menu{display:none;background:none;border:1px solid #a8863a;border-radius:8px;min-height:44px;padding:0 14px;cursor:pointer}
+@media(max-width:860px){
+  #menu{display:block}
+  .top nav{display:none;position:absolute;inset-inline:0;top:100%;background:var(--deep);padding:8px 16px 14px;border-bottom:1px solid #a8863a;grid-template-columns:1fr 1fr}
+  .top nav.open{display:grid}
+}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:6px 18px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:500;text-decoration:none;cursor:pointer}
+.btn:hover{border-color:var(--gold)}
+.btn.gold{background:var(--gold-btn);border-color:var(--gold-btn);color:var(--on-gold);font-weight:700}
+.btn.gold:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--on-deep);border-color:#a8863a}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+/* hero */
+.hero{padding:44px 0 40px;background-image:var(--pat),linear-gradient(160deg,#17604a,var(--deep) 65%)}
+.hero h1{font-size:clamp(2.1rem,6vw,3.3rem)}
+.lead{color:var(--on-deep-soft);max-width:66ch;margin-top:8px}
+.search{display:flex;background:#fffdf7;border-radius:12px;padding:6px;margin-top:20px;max-width:680px;border:1px solid var(--line)}
+.search input{flex:1;min-width:0;border:0;background:none;padding:0 12px;min-height:44px;font-size:16px;color:#1d2a24;border-radius:8px}
+.search input::placeholder{color:#646b62;opacity:1}
+.search .btn{background:#9a6f14;border-color:#9a6f14;color:#fffaf0}
+.stats{display:flex;flex-wrap:wrap;gap:4px 26px;margin:18px 0 30px}
+.stats a{text-decoration:none;color:var(--on-deep-soft);font-size:.92rem;min-height:44px}
+.stats b{display:block;font-size:1.7rem;line-height:1.3;color:var(--gold-on-deep);font-variant-numeric:tabular-nums}
+.stats a:hover{color:var(--on-deep);text-decoration:underline}
+.today{position:relative;background:var(--feature);color:var(--ink);border:2px solid #b88a2a;border-radius:16px;padding:28px 20px 20px}
+.today .tag{position:absolute;top:-16px;inset-inline-start:18px;background:#9a6f14;color:#fffaf0;border-radius:8px;padding:2px 14px;font-weight:700;font-size:.92rem}
+.who{display:flex;gap:14px;align-items:center}
+.who h2,.who h3{font-size:1.4rem}.today .who h2{font-size:2rem}
+.laqab{color:var(--gold);font-size:.95rem}
+.med{flex:none;width:58px;height:58px}.today .med,.bio .med{width:92px;height:92px}
+.med text{font:700 30px var(--serif);fill:#0f3d2e}
+/* sections */
+section{padding:40px 0}
+.head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.head h2{font-size:1.75rem}
+.head h2::before{content:"";display:inline-block;width:18px;height:18px;margin-inline-end:10px;background:var(--gold);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);vertical-align:-1px}
+.deep .head h2::before{background:var(--gold-on-deep)}
+.head a{min-height:44px;display:inline-flex;align-items:center}
+.mint{background:var(--mint)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow);min-width:0}
+a.card{text-decoration:none;display:block}a.card:hover{border-color:var(--gold)}
+.card p.sum{color:var(--soft);margin-top:10px;font-size:.95rem}
+.done{color:var(--ok-ink);background:var(--ok);border-radius:6px;padding:1px 9px;font-size:.85rem;display:inline-block}
+.step{display:block;width:100%;text-align:start;text-decoration:none;background:rgba(20,90,67,.75);border:1px solid #7c6a35;border-radius:14px;padding:16px;color:var(--on-deep)}
+.step:hover{border-color:var(--gold-on-deep)}
+.step h3{color:var(--gold-on-deep);font-size:1.3rem}.step small{color:var(--on-deep-soft);font-size:.9rem;display:block}
+.cats{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))}
+.card.cat{display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:700;min-height:56px;padding:8px 16px!important}
+.num{background:var(--badge);color:var(--badge-ink);border-radius:20px;padding:0 11px;font-size:.92rem;font-variant-numeric:tabular-nums}
+.grid.four{grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr))}
+/* hadith */
+.hd{border-inline-start:4px solid var(--gold-btn);display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.hd blockquote{margin:0;font:400 1.4rem/2.05 var(--serif)}
+.meta{color:var(--soft);font-size:.93rem}.meta a{color:var(--gold)}
+.grade{background:var(--ok);color:var(--ok-ink);border-radius:6px;padding:1px 10px;font-size:.88rem}
+.hd .btn{margin-top:auto}
+/* page */
+.page{padding-block:28px 60px}
+.page h1{font-size:clamp(1.9rem,5vw,2.5rem)}
+.intro{color:var(--soft);max-width:70ch;margin:4px 0 20px}
+.filters{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:14px}
+.filters label{display:grid;gap:2px;font-size:.9rem;color:var(--soft);flex:1 1 200px}
+.filters input,.filters select{min-height:46px;border:1px solid var(--line);border-radius:9px;background:var(--card);padding:0 12px;color:var(--ink);width:100%;font-size:16px}
+.count{color:var(--soft);margin-bottom:12px}
+.back{display:inline-flex;min-height:44px;align-items:center;color:var(--gold)}
+.bio .who{margin:6px 0 12px;flex-wrap:wrap}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips a{background:var(--badge);color:var(--badge-ink);text-decoration:none;border-radius:8px;padding:0 13px;min-height:44px;display:flex;align-items:center;font-size:.93rem}
+.cols{display:grid;gap:26px;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:start;margin-top:22px}
+@media(max-width:800px){.cols{grid-template-columns:minmax(0,1fr)}}
+.block{margin-bottom:28px}.block>h2{font-size:1.45rem;margin-bottom:8px}
+.src{color:var(--gold);font-size:.88rem;white-space:normal}
+dl{margin:0}dt{color:var(--soft);font-size:.88rem;margin-top:10px}dd{margin:0}
+.facts{margin:0;padding-inline-start:20px;display:grid;gap:10px}.facts li::marker{color:var(--gold)}
+.story{font-size:1.06rem;line-height:2}
+.lesson{background:var(--mint);border-radius:12px;padding:14px 18px;margin-top:14px}
+/* quiz */
+.quiz{max-width:720px}
+.bar{height:9px;background:var(--badge);border-radius:9px;overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;background:var(--gold-btn);border-radius:9px}
+.opts{display:grid;gap:10px;margin:16px 0}
+.opt{justify-content:flex-start;text-align:start;min-height:52px;width:100%}
+.opt.right{background:var(--ok);color:var(--ok-ink);border-color:currentColor}.opt.wrong{background:var(--bad);color:var(--bad-ink);border-color:currentColor}
+.opt:disabled{cursor:default;opacity:1}
+.big{font:700 2.6rem/1.3 var(--sans);color:var(--gold);font-variant-numeric:tabular-nums}
+.badge-off{opacity:.72;border-style:dashed}
+.week{display:flex;gap:6px;margin:12px 0;flex-wrap:wrap}.week span{flex:1 1 40px;max-width:80px;text-align:center;border:1px solid var(--line);border-radius:9px;padding:5px 2px;font-size:.84rem}.week .on{background:var(--ok);color:var(--ok-ink);font-weight:700}
+footer{background:var(--deep);color:var(--on-deep-soft);padding:24px 0;font-size:.93rem}footer a{color:var(--gold-on-deep)}
+#toast{position:fixed;bottom:20px;inset-inline:16px;margin:auto;width:fit-content;max-width:calc(100% - 32px);background:var(--deep);color:var(--on-deep);border:1px solid var(--gold-on-deep);border-radius:10px;padding:9px 18px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
+#toast.on{opacity:1}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#home">موسوعة الصحابة</a>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="nav">القائمة</button>
+  <nav id="nav" aria-label="أقسام الموسوعة"></nav>
+</div></header>
+<main id="app" tabindex="-1"></main>
+<footer><div class="wrap">رضي الله عن أصحاب رسول الله ﷺ أجمعين. أخبار التراجم وأحاديثها معزوّة إلى مصادرها. <a href="#sources">المصادر ومنهج التوثيق</a></div></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+/*DATA*/
+
+/* ---------- ثوابت ---------- */
+const CATS = [
+  ['rashidun','الخلفاء الراشدون','الأربعة الذين خلفوا رسول الله ﷺ في أمته.'],
+  ['ashara','العشرة المبشرون بالجنة','الذين سمّاهم النبي ﷺ في حديث واحد (الترمذي 3748).'],
+  ['sabiqun','السابقون الأولون','من تقدّم إسلامهم في العهد المكي.'],
+  ['muhajirun','المهاجرون','الذين تركوا ديارهم وهاجروا إلى الله ورسوله.'],
+  ['ansar','الأنصار','أهل المدينة الذين آووا ونصروا.'],
+  ['ruwat','رواة الحديث','من المكثرين والحفاظ الذين نقلوا السنة.'],
+  ['ulama','العلماء والفقهاء','أهل الفتوى والقرآن والقضاء والفرائض.'],
+  ['qada','القادة والفرسان','من عُرفوا بالقيادة والبلاء في المشاهد والفتوح.'],
+  ['kuttab','كتّاب الوحي','من ذكرهم أهل التراجم فيمن كتب لرسول الله ﷺ (الاستيعاب 1/68–69).'],
+  ['sahabiyyat','الصحابيات','نساء صحبن رسول الله ﷺ وحملن عنه.'],
+  ['ummahat','أمهات المؤمنين','أزواج رسول الله ﷺ رضي الله عنهن.']
+];
+const NAV = [['home','الرئيسية'],['bios','التراجم'],['cats','التصنيفات'],['hadith','الأحاديث'],['journey','الرحلة'],['quizzes','الاختبارات'],['achievements','إنجازاتي'],['sources','المصادر']];
+const FEATURED = ['abubakr','umar','uthman','ali','khalid','abuhurayra','bilal','salman'];
+const LATEST = ['musab','salman','bilal','ibnabbas'];
+const HOME_HADITH = ['taqwa','nimatan','waratha'];
+const LEVELS = [[0,'مبتدئ'],[20,'متعلّم'],[60,'مجتهد'],[120,'متقن'],[200,'راسخ']];
+const LETTERS = {abubakr:'ب',abuhurayra:'ه',abudharr:'ذ',abuubayda:'ع',ibnabbas:'ع',ibnmasud:'م',ibnumar:'ع'};
+const BY = Object.fromEntries(COMPANIONS.map(c => [c.id, c]));
+const HBY = Object.fromEntries(HADITHS.map(h => [h.id, h]));
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const norm = s => String(s).replace(/[\u0610-\u061a\u064b-\u065f\u0670\u0640]/g,'').replace(/[إأآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/[^\u0621-\u064a0-9a-z ]/gi,' ').replace(/\s+/g,' ').trim().toLowerCase();
+const radi = c => c.g === 'f' ? 'رضي الله عنها' : 'رضي الله عنه';
+/* العدد مع معدوده */
+function count(n, one, two, few, many){ return n===0?'لا '+many.replace(/ًا$/,'')+' بعد' : n===1?one : n===2?two : (n%100>=3&&n%100<=10)?n+' '+few : n+' '+many; }
+const pts = n => n===0 ? '0 نقطة' : count(n,'نقطة واحدة','نقطتان','نقاط','نقطة');
+const daysTxt = n => count(n,'يوم واحد','يومان','أيام','يومًا');
+
+/* ---------- الأيام ---------- */
+function dayKey(d = new Date()){ return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+const keyDate = k => { const [y,m,d] = k.split('-').map(Number); return new Date(y, m-1, d, 12); };
+const addDays = (k, n) => { const d = keyDate(k); d.setDate(d.getDate()+n); return dayKey(d); };
+const dayNo = k => { const [y,m,d] = k.split('-').map(Number); return Math.floor(Date.UTC(y,m-1,d)/864e5); };
+const companionOf = k => COMPANIONS[(dayNo(k)*7) % COMPANIONS.length];   // 7 لا تقسم 30، فيمرّ الجميع في كل 30 يومًا
+
+/* ---------- الحفظ ---------- */
+const KEY = 'sahaba-progress-v1';
+const blank = () => ({days:{}, quiz:{}, prog:{}, read:{}, fav:{}});
+function merge(a, b){
+  const o = blank();
+  for (const s of [a||{}, b||{}]) {
+    for (const k in s.days||{}) { const x = o.days[k] = o.days[k]||{}; for (const f of ['s','r','q']) if (s.days[k][f]) x[f] = 1; }
+    for (const k in s.quiz||{}) if (!o.quiz[k] || s.quiz[k].t < o.quiz[k].t) o.quiz[k] = {s:s.quiz[k].s, t:s.quiz[k].t};
+    for (const k in s.prog||{}) if (!o.prog[k] || s.prog[k].length > o.prog[k].length) o.prog[k] = [...s.prog[k]];
+    for (const k in s.read||{}) if (!o.read[k] || s.read[k] < o.read[k]) o.read[k] = s.read[k];
+    for (const k in s.fav||{}) if (!o.fav[k] || s.fav[k].t > o.fav[k].t) o.fav[k] = {v:s.fav[k].v, t:s.fav[k].t};
+  }
+  for (const k in o.quiz) delete o.prog[k];
+  return o;
+}
+let S = blank(), localOK = true, doc = null, remoteReady = false, saving = false, dirty = false;
+try { S = merge(JSON.parse(localStorage.getItem(KEY)||'null')); } catch(e) { localOK = false; }
+function save(){
+  try { localStorage.setItem(KEY, JSON.stringify(S)); localOK = true; } catch(e) { localOK = false; }
+  dirty = true; push();
+}
+async function push(){
+  if (!remoteReady || saving || !dirty) return;
+  saving = true; dirty = false;
+  try { await doc.set(JSON.parse(JSON.stringify(S))); } catch(e) { dirty = true; saving = false; return; }
+  saving = false; if (dirty) push();
+}
+const same = (a,b) => { const st = x => x && typeof x==='object' && !Array.isArray(x) ? '{'+Object.keys(x).sort().map(k=>k+':'+st(x[k])).join()+'}' : JSON.stringify(x); return st(a)===st(b); };
+async function connect(){
+  if (!window.claude || !claude.use) return;
+  try {
+    const [db, user] = await Promise.all([claude.use('db'), claude.use('user')]);
+    if (!db || !user) return;
+    const id = await user.id(); if (!id) return;
+    doc = db.doc('data/users/'+id+'/progress');
+    doc.onSnapshot(snap => {
+      if (snap.metadata && snap.metadata.fromCache) return;
+      const r = snap.exists ? snap.data() : null, before = S;
+      const next = merge(S, r); remoteReady = true;
+      const changed = !same(next, before); S = next;
+      if (changed) { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){} if (!busy()) render(true); }
+      if (!same(S, merge(r))) { dirty = true; push(); }
+    }, () => { remoteReady = false; });
+  } catch(e) { /* تبقى النسخة المحلية */ }
+}
+const busy = () => { const a = document.activeElement; return (a && /INPUT|SELECT/.test(a.tagName)) || (quiz && location.hash.slice(1)===quiz.route); };
+
+/* ---------- النقاط والسلسلة ---------- */
+const points = () => Object.values(S.quiz).reduce((a,q) => a+q.s, 0);
+function level(){ const p = points(); let i = 0; LEVELS.forEach((l,j) => { if (p>=l[0]) i=j; }); const nx = LEVELS[i+1];
+  return {name:LEVELS[i][1], next:nx, pct: nx ? Math.round((p-LEVELS[i][0])/(nx[0]-LEVELS[i][0])*100) : 100}; }
+const full = k => { const d = S.days[k]; return !!(d && d.s && d.r && d.q); };
+function streak(){ let k = dayKey(), n = 0; if (!full(k)) k = addDays(k,-1); while (full(k)) { n++; k = addDays(k,-1); } return n; }
+function best(){ let b = 0; for (const k in S.days) if (full(k) && !full(addDays(k,-1))) { let n=0,x=k; while (full(x)) { n++; x=addDays(x,1); } b=Math.max(b,n); } return b; }
+function mark(f){ const k = dayKey(); (S.days[k] = S.days[k]||{})[f] = 1; save(); }
+function markRead(id){ if (!S.read[id]) S.read[id] = dayKey(); if (id===companionOf(dayKey()).id) { const k=dayKey(); (S.days[k]=S.days[k]||{}).s=1; } save(); }
+const streakTxt = () => { const n = streak(); return n ? 'سلسلتك: '+daysTxt(n) : 'ابدأ سلسلتك اليوم'; };
+
+/* ---------- قطع الواجهة ---------- */
+function medal(c){
+  let p=''; for (let i=0;i<12;i++) p+=`<ellipse cx="50" cy="24" rx="9" ry="21" transform="rotate(${i*30} 50 50)"/>`;
+  const L = LETTERS[c.id] || norm(c.name)[0];
+  return `<svg class="med" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="#0f3d2e"/><g fill="none" stroke="#e5c26b" stroke-width="1.6">${p}<circle cx="50" cy="50" r="47"/></g><circle cx="50" cy="50" r="21" fill="#fbf6ea" stroke="#e5c26b"/><text x="50" y="59" text-anchor="middle">${L}</text></svg>`;
+}
+const card = c => `<a class="card" href="#c-${c.id}"><div class="who">${medal(c)}<div><h3>${c.name}</h3><div class="laqab">${c.laqab}</div></div></div><p class="sum">${c.sum}</p>${S.read[c.id]?'<span class="done">قرأتها</span>':''}</a>`;
+const narrator = h => { const m = h.c.map(i=>BY[i]).filter(Boolean).find(c => norm(h.n).includes(norm(c.name)) || (c.id==='aisha'&&/^عائشة/.test(h.n)) || (c.id==='ubayy'&&/بن كعب/.test(h.n))); return m ? `<a href="#c-${m.id}">${h.n}</a>` : h.n; };
+const srcLinks = h => h.src.split('، ').map((s,i) => `<a href="${h.u[i]}" target="_blank" rel="noopener">${s}</a>`).join('، ');
+const hcard = h => `<article class="card hd"><blockquote>«${h.t}»</blockquote><div class="meta">الراوي: ${narrator(h)} • ${srcLinks(h)}</div><span class="grade">${h.g}</span><p>${h.b}</p><button class="btn" type="button" data-copy="${h.id}">نسخ</button></article>`;
+const catCard = ([id,n]) => `<a class="card cat" href="#cat-${id}"><span>${n}</span><span class="num">${COMPANIONS.filter(c=>c.cats.includes(id)).length}</span></a>`;
+const cited = ([t,s]) => `${t}${s?` <span class="src">[${s}]</span>`:''}`;
+const head = (t,l,h) => `<div class="head"><h2>${t}</h2>${l?`<a href="#${l}">${h} ←</a>`:''}</div>`;
+const ticked = v => v ? '<span class="done">تمّت</span>' : '';
+
+/* ---------- الصفحات ---------- */
+const V = {};
+V.home = () => {
+  const k = dayKey(), c = companionOf(k), d = S.days[k]||{}, l = level();
+  return `<div class="hero pattern"><div class="wrap">
+    <h1>تعرّف على خير القرون</h1>
+    <p class="lead">سِيَر الصحابة والصحابيات رضي الله عنهم كما نقلتها كتب التراجم ودواوين السنة: نسبهم ومواقفهم ومناقبهم، موثقةً بمصادرها، مع رحلة يومية تكتشف فيها صحابياً جديداً.</p>
+    <form class="search" data-search role="search"><input id="q-home" type="search" aria-label="ابحث في الموسوعة" placeholder="ابحث باسم صحابي، لقب، قبيلة، غزوة، أو حديث…" autocomplete="off"><button class="btn">بحث</button></form>
+    <div class="stats"><a href="#bios"><b>${COMPANIONS.length}</b>ترجمة موثقة</a><a href="#hadith"><b>${HADITHS.length}</b>حديثاً مخرّجاً</a><a href="#cats"><b>${CATS.length}</b>تصنيفاً</a><a href="#achievements"><b>${points()}</b>نقاطك</a></div>
+    <div class="today"><span class="tag">صحابي اليوم</span><div class="who">${medal(c)}<div><h2>${c.name}</h2><div class="laqab">${c.laqab}</div></div></div><p style="margin-top:12px">${c.sum}</p>
+      <div class="btns"><a class="btn gold" href="#journey">ابدأ رحلة اليوم</a><a class="btn" href="#c-${c.id}">الترجمة كاملة</a></div></div>
+  </div></div>
+  <section class="pattern deep"><div class="wrap"><div class="head"><h2>رحلة مع الصحابة</h2><span>${streakTxt()}</span></div>
+    <div class="grid">
+      <a class="step" href="#journey"><h3>١. صحابي اليوم</h3>${c.name}<small>كل يوم صحابي جديد</small>${ticked(d.s)}</a>
+      <a class="step" href="#journey-story"><h3>٢. قصة اليوم</h3>موقف، ومنقبة، ودرس مستفاد<small>${d.r?'':'لم تُقرأ بعد'}</small>${ticked(d.r)}</a>
+      <a class="step" href="#quiz-daily"><h3>٣. اختبار اليوم</h3>خمسة أسئلة قصيرة<small>نقطة عن كل إجابة صحيحة</small>${ticked(d.q)}</a>
+    </div><div class="btns"><a class="btn gold" href="#journey">صفحة الرحلة</a><a class="btn ghost" href="#achievements">سجل إنجازاتي</a></div></div></section>
+  <section><div class="wrap">${head('أبرز الصحابة','bios','كل التراجم')}<div class="grid four">${FEATURED.map(i=>card(BY[i])).join('')}</div></div></section>
+  <section class="mint"><div class="wrap">${head('التصنيفات','cats','عرض الكل')}<div class="cats">${CATS.map(catCard).join('')}</div></div></section>
+  <section><div class="wrap">${head('أحدث الإضافات')}<div class="grid four">${LATEST.map(i=>card(BY[i])).join('')}</div></div></section>
+  <section class="mint"><div class="wrap">${head('من الأحاديث النبوية','hadith','مكتبة الأحاديث')}<div class="grid">${HOME_HADITH.map(i=>hcard(HBY[i])).join('')}</div></div></section>
+  <section><div class="wrap">${head('الاختبارات والمسابقات')}<div class="grid">
+    <div class="card"><h3>اختبار اليوم</h3><p class="sum">خمسة أسئلة: ثلاثة عن ${c.name}، واثنان مراجعة لمن سبقه.</p><div class="btns"><a class="btn gold" href="#quiz-daily">${d.q?'مراجعة الاختبار':'ابدأ الاختبار'}</a></div></div>
+    <div class="card"><h3>اختبر معلوماتك</h3><p class="sum">اختر أي صحابي واختبر نفسك في سيرته. النقاط تُحتسب في المرة الأولى.</p><div class="btns"><a class="btn" href="#quizzes">اختر صحابياً</a></div></div>
+    <div class="card"><h3>مستواك</h3><p class="sum">${l.name} — ${pts(points())}</p><div class="bar"><i style="width:${l.pct}%"></i></div><div class="btns"><a class="btn" href="#achievements">لوحة الإنجازات</a></div></div>
+  </div></div></section>`;
+};
+
+const ui = {bios:{q:'',cat:'',sort:'default'}, had:{q:'',topic:'',c:''}, search:''};
+try { Object.assign(ui, JSON.parse(sessionStorage.getItem('sahaba-ui')||'{}')); } catch(e){}
+const saveUI = () => { try { sessionStorage.setItem('sahaba-ui', JSON.stringify(ui)); } catch(e){} };
+const NOISE = new Set(['بن','بنت','رضي','الله','عنه','عنها']);
+const terms = q => norm(q).split(' ').filter(w => w && !NOISE.has(w)).map(w => w.length>4 ? w.replace(/^ال/,'') : w);
+const ctext = {}, htext = {};
+COMPANIONS.forEach(c => ctext[c.id] = norm([c.name,c.laqab,c.kunya,c.tribe,c.bat,c.sum,c.nasab[0],c.st,c.s[0],...c.facts.map(f=>f[0]),...c.cats.map(k=>CATS.find(x=>x[0]===k)[1])].join(' ')));
+HADITHS.forEach(h => htext[h.id] = norm([h.t,h.n,h.b,h.k,h.src].join(' ')));
+function findC(q){ const w = terms(q); if (!w.length) return norm(q) ? [] : COMPANIONS;
+  return COMPANIONS.filter(c => w.every(x => ctext[c.id].includes(x))).sort((a,b) => { const s = c => { const n = norm(c.name+' '+c.laqab); return w.every(x=>n.includes(x)) ? 0 : 1; }; return s(a)-s(b); }); }
+function findH(q){ const w = terms(q); if (!w.length) return norm(q) ? [] : HADITHS; return HADITHS.filter(h => w.every(x => htext[h.id].includes(x))); }
+const none = t => `<div class="card"><p>${t}</p></div>`;
+
+V.bios = () => `<div class="wrap page"><h1>كل التراجم</h1><p class="intro">ثلاثون ترجمة، كل خبر فيها معزوّ إلى كتابه وجزئه وصفحته.</p>
+  <div class="filters"><label>بحث<input id="b-q" type="search" value="${esc(ui.bios.q)}" placeholder="اسم، لقب، قبيلة، غزوة…"></label>
+  <label>التصنيف<select id="b-cat"><option value="">الكل</option>${CATS.map(c=>`<option value="${c[0]}" ${ui.bios.cat===c[0]?'selected':''}>${c[1]}</option>`).join('')}</select></label>
+  <label>العرض<select id="b-sort">${[['default','الترتيب الأصلي'],['abc','أبجديًا'],['unread','ما لم أقرأه'],['fav','المحفوظة']].map(o=>`<option value="${o[0]}" ${ui.bios.sort===o[0]?'selected':''}>${o[1]}</option>`).join('')}</select></label></div><div id="list">${bioList()}</div></div>`;
+function bioList(){ let L = findC(ui.bios.q).filter(c => !ui.bios.cat || c.cats.includes(ui.bios.cat)); const s = ui.bios.sort;
+  if (s==='abc') L = [...L].sort((a,b)=>a.name.localeCompare(b.name,'ar')); if (s==='unread') L = L.filter(c=>!S.read[c.id]); if (s==='fav') L = L.filter(c=>S.fav[c.id]&&S.fav[c.id].v);
+  return L.length ? `<p class="count" role="status">${count(L.length,'ترجمة واحدة','ترجمتان','تراجم','ترجمة')}</p><div class="grid">${L.map(card).join('')}</div>` : none(s==='fav'?'لم تحفظ تراجم بعد. افتح أي ترجمة واضغط «احفظ الترجمة».':'لا توجد ترجمة تطابق هذا الاختيار. جرّب كلمة أقصر أو تصنيفًا آخر.'); }
+
+V.bio = id => { const c = BY[id], hs = HADITHS.filter(h=>h.c.includes(id)), i = COMPANIONS.indexOf(c), nx = COMPANIONS[(i+1)%30], pv = COMPANIONS[(i+29)%30], fav = S.fav[id]&&S.fav[id].v, q = S.quiz['c-'+id];
+  return `<div class="wrap page bio"><a class="back" href="#bios">→ كل التراجم</a>
+  <div class="who">${medal(c)}<div><h1>${c.name}</h1><div class="laqab">${c.laqab} — ${radi(c)}</div></div></div>
+  <p style="max-width:70ch">${c.sum}</p>
+  <div class="chips">${c.cats.map(k=>`<a href="#cat-${k}">${CATS.find(x=>x[0]===k)[1]}</a>`).join('')}</div>
+  <div class="btns"><button class="btn gold" type="button" data-read="${id}" ${S.read[id]?'disabled':''}>${S.read[id]?'قرأت هذه الترجمة':'أتممت القراءة'}</button><a class="btn" href="#quiz-${id}">${q?`اختبار السيرة (${q.s} من 5)`:'اختبر نفسك في سيرته'.replace('سيرته',c.g==='f'?'سيرتها':'سيرته')}</a><button class="btn" type="button" data-fav="${id}" aria-pressed="${!!fav}">${fav?'محفوظة (إزالة)':'احفظ الترجمة'}</button></div>
+  <div class="cols"><div>
+    <div class="block"><h2>من سيرت${c.g==='f'?'ها':'ه'}</h2><ul class="facts">${c.facts.map(f=>`<li>${cited(f)}</li>`).join('')}</ul></div>
+    <div class="block"><h2>${c.st}</h2><p class="story">${cited(c.s)}</p><div class="lesson"><strong>الدرس المستفاد:</strong> ${c.les}</div></div>
+    ${hs.length?`<div class="block"><h2>أحاديث في فضل${c.g==='f'?'ها':'ه'} أو من روايت${c.g==='f'?'ها':'ه'}</h2><div style="display:grid;gap:14px">${hs.map(hcard).join('')}</div></div>`:''}
+  </div><aside class="card"><h2 style="font-size:1.35rem">بطاقة تعريف</h2><dl>
+    <dt>النسب</dt><dd>${cited(c.nasab)}</dd>${c.kunya!=='—'?`<dt>الكنية</dt><dd>${c.kunya}</dd>`:''}<dt>القبيلة</dt><dd>${c.tribe}</dd><dt>المولد</dt><dd>${cited(c.born)}</dd><dt>الوفاة</dt><dd>${cited(c.died)}</dd>${c.bat?`<dt>المشاهد</dt><dd>${c.bat}</dd>`:''}
+  </dl></aside></div>
+  <div class="btns" style="justify-content:space-between"><a class="btn" href="#c-${pv.id}">→ ${pv.name}</a><a class="btn" href="#c-${nx.id}">${nx.name} ←</a></div></div>`; };
+
+V.cats = () => `<div class="wrap page"><h1>التصنيفات</h1><p class="intro">قد يدخل الصحابي في أكثر من تصنيف. الأعداد لمن تُرجم له في هذه الموسوعة، لا لجميع الصحابة.</p><div class="grid">${CATS.map(k=>{const L=COMPANIONS.filter(c=>c.cats.includes(k[0]));return `<a class="card" href="#cat-${k[0]}"><div style="display:flex;justify-content:space-between;align-items:center"><h3>${k[1]}</h3><span class="num">${L.length}</span></div><p class="sum">${k[2]}</p></a>`;}).join('')}</div></div>`;
+V.cat = id => { const k = CATS.find(c=>c[0]===id), L = COMPANIONS.filter(c=>c.cats.includes(id)); return `<div class="wrap page"><a class="back" href="#cats">→ كل التصنيفات</a><h1>${k[1]}</h1><p class="intro">${k[2]}</p><div class="grid">${L.map(card).join('')}</div></div>`; };
+
+V.hadith = () => { const T = [...new Set(HADITHS.map(h=>h.k))]; return `<div class="wrap page"><h1>مكتبة الأحاديث</h1><p class="intro">نصوص الأحاديث من كتب السنة برقم كل حديث ودرجته. اضغط رقم الحديث لقراءته كاملًا بسنده في موقع sunnah.com.</p>
+  <div class="filters"><label>بحث<input id="h-q" type="search" value="${esc(ui.had.q)}" placeholder="كلمة من الحديث أو اسم الراوي…"></label>
+  <label>الموضوع<select id="h-topic"><option value="">الكل</option>${T.map(t=>`<option ${ui.had.topic===t?'selected':''}>${t}</option>`).join('')}</select></label>
+  <label>الصحابي<select id="h-c"><option value="">الكل</option>${COMPANIONS.filter(c=>HADITHS.some(h=>h.c.includes(c.id))).map(c=>`<option value="${c.id}" ${ui.had.c===c.id?'selected':''}>${c.name}</option>`).join('')}</select></label></div><div id="list">${hadList()}</div></div>`; };
+function hadList(){ const L = findH(ui.had.q).filter(h => (!ui.had.topic||h.k===ui.had.topic)&&(!ui.had.c||h.c.includes(ui.had.c)));
+  return L.length ? `<p class="count" role="status">${count(L.length,'حديث واحد','حديثان','أحاديث','حديثًا')}</p><div class="grid">${L.map(hcard).join('')}</div>` : none('لا يوجد حديث يطابق هذا الاختيار. جرّب كلمة أخرى أو أعد الموضوع إلى «الكل».'); }
+
+V.search = () => `<div class="wrap page"><h1>البحث</h1><form class="search" data-search role="search" style="margin-bottom:20px"><input id="q-search" type="search" aria-label="ابحث في الموسوعة" value="${esc(ui.search)}" placeholder="ابحث باسم صحابي، لقب، قبيلة، غزوة، أو حديث…" autocomplete="off"><button class="btn">بحث</button></form><div id="list">${searchList()}</div></div>`;
+function searchList(){ if (!norm(ui.search)) return none('اكتب كلمة للبحث، مثل: الفاروق، الأنصار، مؤتة، الحياء.'); const c = findC(ui.search), h = findH(ui.search);
+  if (!c.length && !h.length) return none('لا توجد نتائج لـ «'+esc(ui.search)+'». جرّب كلمة واحدة، أو اسمًا بلا ألقاب.');
+  return (c.length?`<div class="block"><h2>التراجم (${c.length})</h2><div class="grid">${c.map(card).join('')}</div></div>`:'')+(h.length?`<div class="block"><h2>الأحاديث (${h.length})</h2><div class="grid">${h.map(hcard).join('')}</div></div>`:''); }
+
+V.journey = () => { const k = dayKey(), c = companionOf(k), d = S.days[k]||{}, virtue = HADITHS.find(h=>h.k==='المناقب'&&h.c[0]===c.id) || HADITHS.find(h=>h.k==='المناقب'&&h.c.includes(c.id)) || HADITHS.find(h=>h.c.includes(c.id));
+  const wk = [...Array(7)].map((_,i)=>addDays(k,i-6)), nx = companionOf(addDays(k,1)), n = [d.s,d.r,d.q].filter(Boolean).length;
+  return `<div class="wrap page"><h1>رحلة اليوم</h1><p class="intro">ثلاث خطوات قصيرة كل يوم. إذا أتممتها كلها حُسب اليوم في سلسلتك.</p>
+  <strong>${streakTxt()}</strong> — أتممت ${n} من 3 خطوات اليوم
+  <div class="week">${wk.map(x=>`<span class="${full(x)?'on':''}" ${x===k?'aria-current="date"':''}>${keyDate(x).toLocaleDateString('ar',{weekday:'short'})}<br>${full(x)?'تمّ':'—'}</span>`).join('')}</div>
+  <div class="block card"><h2>١. صحابي اليوم ${ticked(d.s)}</h2><div class="who" style="margin-top:8px">${medal(c)}<div><h3>${c.name}</h3><div class="laqab">${c.laqab}</div></div></div><p style="margin:10px 0">${c.sum}</p><ul class="facts">${c.facts.slice(0,3).map(f=>`<li>${cited(f)}</li>`).join('')}</ul><div class="btns">${d.s?'':`<button class="btn gold" type="button" data-step="s">أتممت الخطوة الأولى</button>`}<a class="btn" href="#c-${c.id}">الترجمة كاملة</a></div></div>
+  <div class="block card" id="story"><h2>٢. قصة اليوم ${ticked(d.r)}</h2><h3 style="margin:8px 0">${c.st}</h3><p class="story">${cited(c.s)}</p>${virtue?`<h3 style="margin:16px 0 8px">المنقبة</h3><blockquote style="margin:0;font:1.35rem/2 var(--serif)">«${virtue.t}»</blockquote><div class="meta">${srcLinks(virtue)} — ${virtue.g}</div>`:''}<div class="lesson"><strong>الدرس المستفاد:</strong> ${c.les}</div>${d.r?'':'<div class="btns"><button class="btn gold" type="button" data-step="r">قرأت القصة</button></div>'}</div>
+  <div class="block card"><h2>٣. اختبار اليوم ${ticked(d.q)}</h2><p>خمسة أسئلة قصيرة، ونقطة عن كل إجابة صحيحة.</p><div class="btns"><a class="btn gold" href="#quiz-daily">${d.q?'مراجعة الاختبار':'ابدأ الاختبار'}</a></div></div>
+  <p class="count">صحابي الغد: ${nx.name}</p></div>`; };
+
+/* ---------- الاختبار ---------- */
+function rng(seed){ let h = 2166136261; for (const ch of seed) { h ^= ch.charCodeAt(0); h = Math.imul(h,16777619); } return () => { h += 0x6D2B79F5; let t = Math.imul(h^h>>>15, 1|h); t = t+Math.imul(t^t>>>7,61|t)^t; return ((t^t>>>14)>>>0)/4294967296; }; }
+function shuffle(a, r){ a = [...a]; for (let i=a.length-1;i>0;i--) { const j = Math.floor(r()*(i+1)); [a[i],a[j]] = [a[j],a[i]]; } return a; }
+function buildQuiz(id){
+  const day = dayKey(), key = id==='daily' ? 'd-'+day : 'c-'+id, r = rng(key); let qs;
+  if (id==='daily') { const a = companionOf(day), b = companionOf(addDays(day,-1)), c = companionOf(addDays(day,-2)); const pick = (x,n) => shuffle(x.quiz.map(q=>({...q,c:x.id})), r).slice(0,n); qs = [...pick(a,3),...pick(b,1),...pick(c,1)]; }
+  else qs = BY[id].quiz.map(q=>({...q,c:id}));
+  qs = qs.map(q => ({...q, right:q.o[0], opts:shuffle(q.o, r)}));
+  return {id, key, route:'quiz-'+id, qs, title: id==='daily' ? 'اختبار اليوم' : 'اختبار: '+BY[id].name, ans:[], practice:!!S.quiz[key], shown:false};
+}
+let quiz = null;
+V.quiz = id => {
+  const day = dayKey();
+  if (!quiz || quiz.id!==id || (id==='daily' && quiz.key!=='d-'+day)) { quiz = buildQuiz(id); if (!quiz.practice) { quiz.ans = [...(S.prog[quiz.key]||[])]; } else quiz.over = true; }
+  const z = quiz, n = z.ans.length, back = id==='daily' ? ['journey','رحلة اليوم'] : ['quizzes','الاختبارات'];
+  const top = `<div class="wrap page quiz"><a class="back" href="#${back[0]}">→ ${back[1]}</a><h1>${z.title}</h1>`;
+  if (z.over || (n===5 && !z.shown)) {
+    const s = z.over && n<5 ? S.quiz[z.key].s : z.ans.filter((a,i)=>a===z.qs[i].right).length;
+    return top + `<div class="card" style="margin-top:14px"><div class="big">${s} من 5</div><p>${s===5?'أحسنت، إجاباتك كلها صحيحة.':s>=3?'نتيجة طيبة. راجع ما فاتك في الترجمة.':'اقرأ الترجمة ثم أعد المحاولة للتدرّب.'}</p><p class="count">${z.practice&&n===5?'هذه محاولة تدريب، ونقاطك محسوبة من المحاولة الأولى.':'أضيفت إلى رصيدك: '+pts(S.quiz[z.key]?S.quiz[z.key].s:s)+'. مجموعك الآن: '+pts(points())+'.'}</p><div class="btns"><button class="btn gold" type="button" data-again>أعد الاختبار للتدرّب</button><a class="btn" href="#${id==='daily'?'achievements':'c-'+id}">${id==='daily'?'لوحة الإنجازات':'راجع الترجمة'}</a></div></div>
+    <div class="block" style="margin-top:24px"><h2>الإجابات الصحيحة</h2><ol class="facts">${z.qs.map((q,i)=>`<li>${q.q}<br><strong>${q.right}</strong>${n===5&&z.ans[i]!==q.right?`<br><span class="meta">إجابتك: ${esc(z.ans[i])}</span>`:''}</li>`).join('')}</ol></div></div>`;
+  }
+  const i = z.shown ? n-1 : n, q = z.qs[i], a = z.shown ? z.ans[i] : null;
+  return top + `<p class="count">السؤال ${i+1} من 5${z.practice?' — تدريب بلا نقاط':''}</p><div class="bar"><i style="width:${(i+(a?1:0))*20}%"></i></div><h2 id="question" tabindex="-1" style="font-size:1.5rem">${q.q}</h2>
+  <div class="opts">${q.opts.map((o,j)=>`<button class="btn opt ${a?(o===q.right?'right':o===a?'wrong':''):''}" type="button" data-opt="${j}" ${a?'disabled':''}>${o}${a&&o===q.right?' — الصحيحة':a&&o===a?' — إجابتك':''}</button>`).join('')}</div>
+  ${a?`<p role="status">${a===q.right?'إجابة صحيحة.':'الإجابة الصحيحة: '+q.right+'.'}</p><div class="btns"><button class="btn gold" type="button" data-next>${n===5?'عرض النتيجة':'السؤال التالي'}</button></div>`:''}</div>`;
+};
+function answer(j){ const z = quiz, q = z.qs[z.ans.length]; if (z.shown || !q) return; z.ans.push(q.opts[j]); z.shown = true;
+  if (!z.practice) { if (z.ans.length<5) S.prog[z.key] = [...z.ans]; else finish(z); save(); } render(true); const b = $('[data-next]'); if (b) b.focus({preventScroll:false}); }
+function finish(z){ if (!S.quiz[z.key]) S.quiz[z.key] = {s:z.ans.filter((a,i)=>a===z.qs[i].right).length, t:Date.now()}; delete S.prog[z.key]; if (z.id==='daily') { const k = z.key.slice(2); (S.days[k]=S.days[k]||{}).q = 1; } }
+
+V.quizzes = () => `<div class="wrap page"><h1>الاختبارات والمسابقات</h1><p class="intro">خمسة أسئلة لكل صحابي. النقاط تُحتسب من المحاولة الأولى فقط، وبعدها تتدرّب كما تشاء.</p><div class="btns" style="margin:0 0 20px"><a class="btn gold" href="#quiz-daily">اختبار اليوم</a><button class="btn" type="button" data-random>اختر لي صحابيًا</button></div><div class="cats">${COMPANIONS.map(c=>{const q=S.quiz['c-'+c.id];return `<a class="card cat" href="#quiz-${c.id}"><span>${c.name}</span><span class="num">${q?q.s+' من 5':'جديد'}</span></a>`;}).join('')}</div></div>`;
+
+function badges(){ const r = Object.keys(S.read).length, p = points(), b = best(), qc = Object.keys(S.quiz).filter(k=>k[0]==='c').length, perfect = Object.values(S.quiz).filter(q=>q.s===5).length, ash = COMPANIONS.filter(c=>c.cats.includes('ashara')&&S.read[c.id]).length, wom = COMPANIONS.filter(c=>c.cats.includes('sahabiyyat')&&S.read[c.id]).length;
+  return [['أول الطريق','اقرأ ترجمة واحدة',r,1],['قارئ السير','اقرأ عشر تراجم',r,10],['خاتم الموسوعة','اقرأ التراجم الثلاثين',r,30],['مع العشرة','اقرأ تراجم العشرة المبشرين',ash,10],['مع الصحابيات','اقرأ تراجم الصحابيات الخمس',wom,5],['إجابات تامة','أجب عن الخمسة كلها في اختبار',perfect,1],['المجتهد','اجمع ستين نقطة',p,60],['صاحب الاختبارات','اختبر نفسك في سيرة عشرة من الصحابة',qc,10],['ثلاثة أيام','أتمم الرحلة ثلاثة أيام متتالية',b,3],['أسبوع كامل','أتمم الرحلة سبعة أيام متتالية',b,7],['شهر مع الصحابة','أتمم الرحلة ثلاثين يومًا متتاليًا',b,30]]; }
+V.achievements = () => { const l = level(), p = points(), fav = COMPANIONS.filter(c=>S.fav[c.id]&&S.fav[c.id].v), B = badges();
+  return `<div class="wrap page"><h1>لوحة الإنجازات</h1><div class="grid" style="margin:18px 0 28px">
+  <div class="card"><h3>مستواك: ${l.name}</h3><div class="big">${p}</div><p class="sum" style="margin:0">مجموع نقاطك</p><div class="bar"><i style="width:${l.pct}%"></i></div><p class="count" style="margin:0">${l.next?`بقي ${pts(l.next[0]-p)} لمستوى «${l.next[1]}»`:'بلغت أعلى مستوى'}</p></div>
+  <div class="card"><h3>السلسلة</h3><div class="big">${streak()}</div><p class="sum" style="margin:0">أيام متتالية الآن. أطول سلسلة: ${best()}</p><div class="btns"><a class="btn" href="#journey">رحلة اليوم</a></div></div>
+  <div class="card"><h3>القراءة</h3><div class="big">${Object.keys(S.read).length} من 30</div><p class="sum" style="margin:0">ترجمة قرأتها</p><div class="bar"><i style="width:${Object.keys(S.read).length/30*100}%"></i></div></div></div>
+  <div class="block"><h2>الأوسمة</h2><div class="grid">${B.map(b=>{const ok=b[2]>=b[3];return `<div class="card ${ok?'':'badge-off'}"><h3>${b[0]} ${ok?'<span class="done">حصلت عليه</span>':''}</h3><p class="sum" style="margin-top:2px">${b[1]}</p>${ok?'':`<p class="count" style="margin:0">${b[2]} من ${b[3]}</p>`}</div>`;}).join('')}</div></div>
+  <div class="block"><h2>التراجم المحفوظة</h2>${fav.length?`<div class="grid">${fav.map(card).join('')}</div>`:none('لم تحفظ تراجم بعد. افتح أي ترجمة واضغط «احفظ الترجمة».')}</div>
+  <p class="count">${remoteReady?'تقدّمك محفوظ في حسابك.':localOK?'تقدّمك محفوظ على هذا الجهاز.':'المتصفح يمنع الحفظ، فسيضيع تقدّمك عند إغلاق الصفحة.'}</p></div>`; };
+
+V.sources = () => `<div class="wrap page" style="max-width:820px"><h1>المصادر ومنهج التوثيق</h1><p class="intro">يظهر بعد كل خبر اسم الكتاب ثم الجزء والصفحة، مثل [الإصابة 4/144]. وما نُقل من كتب الحديث يظهر برقم الحديث.</p>
+  <div class="block"><h2>كتب التراجم</h2><ul class="facts">
+  <li><a href="https://shamela.ws/book/9767" target="_blank" rel="noopener">الإصابة في تمييز الصحابة</a>، الحافظ ابن حجر العسقلاني (ت 852هـ)، تحقيق عادل عبد الموجود وعلي معوض، دار الكتب العلمية، ط1، 1415هـ.</li>
+  <li><a href="https://shamela.ws/book/12288" target="_blank" rel="noopener">الاستيعاب في معرفة الأصحاب</a>، الحافظ ابن عبد البر (ت 463هـ)، تحقيق علي البجاوي، دار الجيل، ط1، 1412هـ.</li>
+  <li><a href="https://shamela.ws/book/10906" target="_blank" rel="noopener">سير أعلام النبلاء</a>، الإمام الذهبي (ت 748هـ)، بإشراف شعيب الأرناؤوط، مؤسسة الرسالة، ط3، 1405هـ. ويُرمز له هنا بـ«السير».</li></ul></div>
+  <div class="block"><h2>كتب الحديث</h2><p>صحيح البخاري، وصحيح مسلم، وسنن أبي داود، وجامع الترمذي، وسنن ابن ماجه. أرقام مسلم على ترقيم محمد فؤاد عبد الباقي.</p></div>
+  <div class="block"><h2>كيف كُتبت المادة</h2><ul class="facts">
+  <li>نصوص الأحاديث منقولة كما هي، وقد يُقتصر على موضع الشاهد من الحديث الطويل.</li>
+  <li>التراجم والقصص تلخيص من الكتب المذكورة، لا نقل حرفي، إلا ما بين علامتي التنصيص. والخلاصة والقبيلة والمشاهد مستفادة من الترجمة نفسها.</li>
+  <li>«متفق عليه» تعني أن البخاري ومسلمًا أخرجا أصل الحديث، وقد يختلف اللفظ بينهما. واللفظ المعروض لأول المصدرين.</li>
+  <li>درجة ما كان خارج الصحيحين من حكم الترمذي أو الألباني كما هو مبيّن.</li>
+  <li>إذا اختلف العلماء في تاريخ ذُكر الخلاف، وما لم يوجد فيه نص كُتب «لم أقف على تاريخ منصوص».</li>
+  <li>ورد «اتق الله حيثما كنت» في الترمذي عن أبي ذر ثم نحوه عن معاذ، ونقل الترمذي عن محمود بن غيلان أن الصحيح حديث أبي ذر، فنُسب هنا إليه.</li>
+  <li>هذه المادة للتعريف والتعليم، ولا تُغني عن الرجوع إلى الأصول وسؤال أهل العلم.</li></ul></div></div>`;
+
+/* ---------- التوجيه ---------- */
+function route(){ const h = location.hash.slice(1) || 'home'; let m;
+  if ((m = h.match(/^c-(.+)$/)) && BY[m[1]]) return ['bio',m[1],'bios'];
+  if ((m = h.match(/^cat-(.+)$/)) && CATS.some(c=>c[0]===m[1])) return ['cat',m[1],'cats'];
+  if ((m = h.match(/^quiz-(.+)$/)) && (m[1]==='daily'||BY[m[1]])) return ['quiz',m[1],m[1]==='daily'?'journey':'quizzes'];
+  if (h==='journey-story') return ['journey','story','journey'];
+  return ['bios','cats','hadith','search','journey','quizzes','achievements','sources'].includes(h) ? [h,null,h] : ['home',null,'home']; }
+function render(keep){ const [v,a,n] = route(), y = scrollY; $('#app').innerHTML = V[v](a);
+  $('#nav').innerHTML = NAV.map(x=>`<a href="#${x[0]}" ${x[0]===n?'aria-current="page"':''}>${x[1]}</a>`).join('');
+  if (keep) scrollTo(0,y); else if (a==='story' && v==='journey') $('#story').scrollIntoView(); else scrollTo(0,0); }
+function closeMenu(){ $('#nav').classList.remove('open'); $('#menu').setAttribute('aria-expanded','false'); }
+addEventListener('hashchange', () => { closeMenu(); if (quiz && quiz.route!==location.hash.slice(1)) quiz = null; render(); $('#app').focus({preventScroll:true}); });
+let tt; function toast(m){ const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(()=>t.classList.remove('on'),2600); }
+
+$('#menu').onclick = () => $('#menu').setAttribute('aria-expanded', $('#nav').classList.toggle('open'));
+addEventListener('keydown', e => { if (e.key==='Escape') closeMenu(); });
+document.addEventListener('click', async e => {
+  const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
+  if (d.copy) { const h = HBY[d.copy], txt = `«${h.t}»\nالراوي: ${h.n}\n${h.src} — ${h.g}`;
+    try { await navigator.clipboard.writeText(txt); toast('نُسخ الحديث مع تخريجه'); }
+    catch(err) { const r = document.createRange(); r.selectNodeContents(b.closest('.hd').querySelector('blockquote')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); toast('تعذّر النسخ. حُدّد لك النص لتنسخه بنفسك'); } }
+  else if (d.read) { markRead(d.read); render(true); toast('سُجّلت القراءة'); }
+  else if (d.fav) { const f = S.fav[d.fav]; S.fav[d.fav] = {v:!(f&&f.v), t:Date.now()}; save(); render(true); const x=$('[data-fav]'); if(x) x.focus(); toast(S.fav[d.fav].v?'حُفظت الترجمة في إنجازاتي':'أُزيلت من المحفوظات'); }
+  else if (d.step) { if (d.step==='s') markRead(companionOf(dayKey()).id); else mark('r'); render(true); toast(full(dayKey())?'أتممت رحلة اليوم':'سُجّلت الخطوة'); }
+  else if (d.opt) answer(+d.opt);
+  else if ('next' in d) { quiz.shown = false; render(); const q = $('#question'); if (q) q.focus({preventScroll:true}); }
+  else if ('again' in d) { const id = quiz.id; quiz = buildQuiz(id); quiz.practice = true; render(); }
+  else if ('random' in d) { const L = COMPANIONS.filter(c=>!S.quiz['c-'+c.id]), P = L.length?L:COMPANIONS; location.hash = 'quiz-'+P[Math.floor(Math.random()*P.length)].id; }
+});
+document.addEventListener('submit', e => { if (!('search' in e.target.dataset)) return; e.preventDefault(); ui.search = e.target.querySelector('input').value.trim(); saveUI(); if (location.hash==='#search') $('#list').innerHTML = searchList(); else location.hash = 'search'; });
+document.addEventListener('input', e => { const i = e.target.id, v = e.target.value; let f;
+  if (i==='b-q') { ui.bios.q = v; f = bioList; } else if (i==='b-cat') { ui.bios.cat = v; f = bioList; } else if (i==='b-sort') { ui.bios.sort = v; f = bioList; }
+  else if (i==='h-q') { ui.had.q = v; f = hadList; } else if (i==='h-topic') { ui.had.topic = v; f = hadList; } else if (i==='h-c') { ui.had.c = v; f = hadList; }
+  else if (i==='q-search') { ui.search = v; f = searchList; }
+  if (f) { saveUI(); $('#list').innerHTML = f(); } });
+let today = dayKey(); const roll = () => { if (dayKey()!==today) { today = dayKey(); if (!busy()) render(true); } };
+setInterval(roll, 60000); document.addEventListener('visibilitychange', roll);
+render(); connect();
+</script>
+</body>
+</html>
